@@ -45,4 +45,32 @@
     margin-top: -20px;
 
 }
+.evolution-table {
+  width: 539px;
+   margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.evolution-table th {
+  background: #2d6cdf;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.evolution-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.evolution-table tr:hover {
+  background: #f3f4f6;
+  transition: 0.2s;
+}
 
